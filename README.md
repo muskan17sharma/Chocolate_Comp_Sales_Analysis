@@ -113,4 +113,12 @@ Chocolate-Company-Gross-Sales-Dashboard/
 
 ---
 
+## output (Report)
+
+- Insights
+- Location
+- Net Sales
+- Product Analysis
+- Promotion Analysis
+- Region wise Gross sales
 
